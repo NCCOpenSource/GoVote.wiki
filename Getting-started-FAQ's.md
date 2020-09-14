@@ -39,7 +39,7 @@ https://docs.microsoft.com/en-us/azure/active-directory-b2c/tokens-overview
 
 We host the app in our standard azure AD tenant with the Azure resources administered though our normal Azure AD, i.e. the web app resource is not in the Azure B2C space
 
-### What Redirect Uri;s are set on the app Registration in B2C AAD?
+### What Redirect Uri's are set on the app Registration in B2C AAD?
 
 In our app registration there’s two reply URL’s for the live environment which are the landing page of the website and then the landing page of the website with /signin-oidc after it
 app up and running now. 
